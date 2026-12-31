@@ -1,20 +1,49 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>وضع عدم الاتصال — الطفل السلفي</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لا يوجد اتصال بالإنترنت</title>
   <style>
-    body { font-family: Tahoma, Arial, sans-serif; background:#f6f5f0; color:#121816; margin:0; padding:24px; }
-    .card { max-width:540px; margin:40px auto; background:#fff; padding:20px; border-radius:16px; box-shadow:0 4px 16px rgba(0,0,0,0.06); }
-    button { padding:10px 18px; border:0; border-radius:10px; background:#0d4f33; color:#fff; font-weight:bold; cursor:pointer; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f6f8f5;
+      color: #1c2b21;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 28px 22px;
+      max-width: 420px;
+      width: 100%;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+      text-align: right;
+    }
+    h1 { font-size: 20px; margin: 0 0 12px; }
+    p { font-size: 15px; line-height: 1.7; color: #4a5a50; margin: 0 0 22px; }
+    button {
+      background: #0d4a2b;
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 12px 24px;
+      font-size: 15px;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
   <div class="card">
-    <h3 style="margin:0 0 8px;">لا يوجد اتصال بالإنترنت</h3>
-    <p style="margin:0 0 14px; color:#5c6661;">يمكنك إعادة المحاولة أو العودة إلى المكتبة لتشغيل المقاطع المحفوظة محليًا. تنزيل المقاطع من جوجل درايف يتطلب اتصالاً بالإنترنت.</p>
-    <button onclick="location.reload()">إعادة المحاولة</button>
+    <h1>لا يوجد اتصال بالإنترنت</h1>
+    <p>يمكنك إعادة المحاولة أو العودة إلى المكتبة لتشغيل المقاطع المحفوظة محلياً. تنزيل المقاطع من جوجل درايف يتطلب اتصالاً بالإنترنت.</p>
+    <button onclick="window.location.href='./'">إعادة المحاولة</button>
   </div>
 </body>
 </html>

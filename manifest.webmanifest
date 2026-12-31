@@ -1,19 +1,10 @@
 {
-  "name": "الطفل السلفي — مكتبة الفيديو",
+  "name": "الطفل السلفي",
   "short_name": "الطفل السلفي",
-  "start_url": "./index.html",
-  "scope": "./",
+  "start_url": "./",
   "display": "standalone",
-  "dir": "rtl",
+  "background_color": "#f6f8f5",
+  "theme_color": "#0d4a2b",
   "lang": "ar",
-  "background_color": "#f6f5f0",
-  "theme_color": "#0d4f33",
-  "icons": [
-    {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='24' fill='%230d4f33'/%3E%3Ctext x='64' y='78' font-size='56' text-anchor='middle' fill='%23f6f5f0' font-family='Arial'%3E%D8%B7%3C/text%3E%3C/svg%3E",
-      "sizes": "128x128",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    }
-  ]
+  "dir": "rtl"
 }
