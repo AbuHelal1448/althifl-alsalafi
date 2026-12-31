@@ -8923,5 +8923,22 @@ function triggerCertificateDownload() {
   }
 </script>
 
+
+<script id="autoOfflineWarmV129">
+(function () {
+  function triggerWarm() {
+    if (!navigator.onLine || !('serviceWorker' in navigator)) return;
+    navigator.serviceWorker.ready.then((reg) => {
+      if (reg && reg.active) {
+        reg.active.postMessage({ type: 'WARM_OFFLINE_CACHE' });
+        try { localStorage.setItem('althifl_last_offline_warm', String(Date.now())); } catch (_) {}
+      }
+    }).catch(() => {});
+  }
+  window.addEventListener('load', () => setTimeout(triggerWarm, 1200));
+  window.addEventListener('online', () => setTimeout(triggerWarm, 800));
+})();
+</script>
+
 </body>
 </html>
