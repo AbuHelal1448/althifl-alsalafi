@@ -1550,6 +1550,153 @@ body:not(.show-delete-mode) .card-top-actions .dl-btn.saved { display: none !imp
     background: #fcfaf4;
   }
 </style>
+
+<style id="topbarPolishV127">
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: linear-gradient(135deg, #0b2419 0%, #123626 60%, #18422f 100%) !important;
+    color: #fff !important;
+    border-bottom: 1.5px solid rgba(212, 175, 55, 0.32) !important;
+    box-shadow: 0 8px 26px rgba(7, 22, 15, 0.22) !important;
+  }
+  .topbar-inner {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 12px 14px !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    min-width: 0;
+    flex: 1;
+  }
+  .brand-emblem {
+    width: 50px !important;
+    height: 50px !important;
+    border-radius: 15px !important;
+    background: linear-gradient(145deg, #f3d27a, #b88a28) !important;
+    padding: 2px !important;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28) !important;
+  }
+  .brand-emblem-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 13px !important;
+    background: #0d261b !important;
+    overflow: hidden;
+  }
+  .brand-title {
+    margin: 0 !important;
+    font-size: 19px !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+    color: #ffffff !important;
+    letter-spacing: 0.1px;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  }
+  .brand-sub {
+    margin: 3px 0 0 !important;
+    font-size: 11.5px !important;
+    line-height: 1.45 !important;
+    color: #d7e7de !important;
+    opacity: 0.94;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .topbar-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    flex-shrink: 0;
+    margin-inline-start: 6px;
+  }
+  .topbar-settings-btn {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border-radius: 13px;
+    border: 1.5px solid #f3d27a;
+    background: #ffffff;
+    color: #0d4a2b;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.28);
+    transition: background 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+  }
+  .topbar-settings-btn:hover {
+    background: #f4f9f6;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.34);
+  }
+  .topbar-settings-btn:active {
+    transform: scale(0.95);
+  }
+  #netStatusBadge {
+    font-size: 9.5px !important;
+    line-height: 1.1 !important;
+    font-weight: 700 !important;
+    padding: 3px 8px !important;
+    border-radius: 999px !important;
+    white-space: nowrap !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    letter-spacing: 0.1px;
+  }
+  #netStatusBadge::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+  #netStatusBadge.online,
+  #netStatusBadge:not(.offline) {
+    color: #ecfdf5 !important;
+    background: rgba(22, 163, 74, 0.92) !important;
+    border: 1px solid rgba(255, 255, 255, 0.45) !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22) !important;
+  }
+  #netStatusBadge.online::before,
+  #netStatusBadge:not(.offline)::before {
+    background: #bbf7d0;
+    box-shadow: 0 0 0 2px rgba(187, 247, 208, 0.28);
+  }
+  #netStatusBadge.offline {
+    color: #fef2f2 !important;
+    background: rgba(220, 38, 38, 0.94) !important;
+    border: 1px solid rgba(255, 255, 255, 0.45) !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22) !important;
+  }
+  #netStatusBadge.offline::before {
+    background: #fecaca;
+    box-shadow: 0 0 0 2px rgba(254, 202, 202, 0.28);
+  }
+  @media (max-width: 480px) {
+    .topbar-inner { padding: 10px 12px !important; }
+    .brand { gap: 10px !important; }
+    .brand-emblem { width: 44px !important; height: 44px !important; border-radius: 13px !important; }
+    .brand-emblem-inner { border-radius: 11px !important; }
+    .brand-title { font-size: 17px !important; }
+    .brand-sub { font-size: 11px !important; }
+    .topbar-settings-btn { width: 38px; height: 38px; font-size: 18px; }
+  }
+</style>
+
 </head>
 <body>
   <header class="topbar">
@@ -1560,21 +1707,15 @@ body:not(.show-delete-mode) .card-top-actions .dl-btn.saved { display: none !imp
           <h1 class="brand-title">الطفل السلفي</h1>
           <p class="brand-sub">مرئيات للطفل المسلم خالية من المحرمات كصور ذوات الأرواح والموسيقى.</p>
         </div>
-        <button id="langToggleBtn" class="mode-btn" type="button" onclick="toggleAppLanguage()" style="margin-inline-start:8px;white-space:nowrap;">EN</button>
+        <div class="topbar-actions">
+          <button id="settingsBtn" class="topbar-settings-btn" type="button" onclick="openAppSettings()" aria-label="الإعدادات" title="الإعدادات"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></button>
+          <span id="netStatusBadge" class="net-badge" role="status" aria-live="polite">متصل بالإنترنت</span>
+        </div>
       </div>
     </div>
   </header>
 
-  <div class="standalone-timer-wrap">
-    <span id="netStatusBadge" class="net-badge" role="status" aria-live="polite">متصل بالشبكة</span>
-    <div class="standalone-timer-actions">
-      <button id="guideOpenBtn" class="guide-btn" type="button" onclick="openGuideModal(true)">التعليمات</button>
-      <button id="feedbackOpenBtn" class="feedback-btn" type="button" onclick="openFeedbackPage()">الشكاوي والمقترحات</button>
-      <button id="timerBtn" class="standalone-timer-btn" type="button" onclick="guardedCycleWatchTimer()">مؤقت المشاهدة: إيقاف</button>
-      <button id="parentLockBtn" class="standalone-timer-btn" type="button" onclick="toggleParentLockMode()">قفل الوالدين: مفعل</button>
-      <button id="parentLockSetupBtn" class="standalone-timer-btn" type="button" onclick="openParentLockSetup()">ضبط قفل الوالدين</button>
-    </div>
-  </div>
+  
 
   <main class="container">
     <div id="libraryView">
@@ -2367,7 +2508,7 @@ function escapeHtml(v) {
       const badge = document.getElementById('netStatusBadge');
       if (!badge) return;
       const online = navigator.onLine !== false;
-      badge.textContent = online ? 'متصل بالشبكة' : 'بدون نت · محلي';
+      badge.textContent = online ? 'متصل بالإنترنت' : 'غير متصل بالإنترنت';
       badge.classList.toggle('offline', !online);
     }
 
@@ -8000,6 +8141,10 @@ function triggerCertificateDownload() {
     'التعليمات': 'Guide',
     'الشكاوى والمقترحات': 'Feedback',
     'الشكاوي والمقترحات': 'Feedback',
+    'متصل بالإنترنت': 'Online',
+    'غير متصل بالإنترنت': 'Offline',
+    'متصل بالنت': 'Online',
+    'غير متصل بالنت': 'Offline',
     'متصل بالشبكة': 'Online',
     'غير متصل بالشبكة': 'Offline',
     'غير متصل': 'Offline',
@@ -8532,6 +8677,250 @@ function triggerCertificateDownload() {
   }
   setTimeout(wrapStartExam, 400);
 })();
+</script>
+
+
+<style>
+  #althiflSettingsModal {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background: rgba(8, 22, 14, 0.58);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+  }
+  #althiflSettingsModal.open {
+    display: flex;
+    animation: althiflFadeIn 0.18s ease-out;
+  }
+  @keyframes althiflFadeIn {
+    from { opacity: 0; transform: scale(0.97); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  .althifl-settings-card {
+    width: 100%;
+    max-width: 440px;
+    max-height: 88vh;
+    overflow-y: auto;
+    background: #ffffff;
+    color: #16241c;
+    border-radius: 22px;
+    padding: 18px 18px 20px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.30);
+    border: 1px solid rgba(13, 74, 43, 0.14);
+    direction: rtl;
+  }
+  .althifl-settings-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e6ece8;
+  }
+  .althifl-settings-head h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+    color: #0d4a2b;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .althifl-settings-close {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 10px;
+    background: #eef3f0;
+    color: #16241c;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s ease;
+  }
+  .althifl-settings-close:hover {
+    background: #dfe8e2;
+  }
+  .althifl-settings-group {
+    margin-bottom: 14px;
+  }
+  .althifl-settings-group:last-child {
+    margin-bottom: 0;
+  }
+  .althifl-settings-group-title {
+    font-size: 12px;
+    font-weight: 800;
+    color: #5b6f63;
+    margin: 0 4px 8px;
+    letter-spacing: 0.2px;
+  }
+  .althifl-settings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  #althiflSettingsModal .standalone-timer-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+  }
+  #althiflSettingsModal .guide-btn,
+  #althiflSettingsModal .feedback-btn,
+  #althiflSettingsModal .standalone-timer-btn,
+  #althiflSettingsModal .althifl-delete-toggle-btn {
+    width: 100% !important;
+    min-height: 46px !important;
+    padding: 11px 14px !important;
+    border-radius: 14px !important;
+    border: 1px solid #d9e4dd !important;
+    background: #f7faf8 !important;
+    color: #16241c !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    font-family: inherit !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    cursor: pointer !important;
+    text-align: right !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
+    transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease !important;
+    margin: 0 !important;
+  }
+  #althiflSettingsModal .guide-btn:hover,
+  #althiflSettingsModal .feedback-btn:hover,
+  #althiflSettingsModal .standalone-timer-btn:hover,
+  #althiflSettingsModal .althifl-delete-toggle-btn:hover {
+    background: #ebf3ee !important;
+    border-color: #b7cfc0 !important;
+  }
+  #althiflSettingsModal .guide-btn:active,
+  #althiflSettingsModal .feedback-btn:active,
+  #althiflSettingsModal .standalone-timer-btn:active,
+  #althiflSettingsModal .althifl-delete-toggle-btn:active {
+    transform: scale(0.99);
+  }
+  
+  #netStatusBadge.online,
+  #netStatusBadge:not(.offline) {
+    color: #ffffff !important;
+    background: #16a34a !important;
+    border: 1px solid rgba(255, 255, 255, 0.78) !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25) !important;
+  }
+  #netStatusBadge.offline {
+    color: #ffffff !important;
+    background: #dc2626 !important;
+    border: 1px solid rgba(255, 255, 255, 0.78) !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25) !important;
+  }
+  #althiflSettingsModal #langToggleBtn::before { content: "🌐"; font-size: 17px; }
+
+  #althiflSettingsModal #guideOpenBtn::before { content: "📘"; font-size: 17px; }
+  #althiflSettingsModal #feedbackOpenBtn::before { content: "💬"; font-size: 17px; }
+  #althiflSettingsModal #timerBtn::before { content: "⏱️"; font-size: 17px; }
+  #althiflSettingsModal #parentLockBtn::before { content: "🔒"; font-size: 17px; }
+  #althiflSettingsModal #parentLockSetupBtn::before { content: "🛡️"; font-size: 17px; }
+  #althiflSettingsModal #althiflDeleteModeBtn {
+    background: #fdf4f3 !important;
+    border-color: #f0cfc9 !important;
+    color: #9e2a20 !important;
+    justify-content: center !important;
+    font-size: 16px !important;
+  }
+  #althiflSettingsModal #althiflDeleteModeBtn::after {
+    content: "إظهار / إخفاء رموز الحذف";
+    font-size: 14px;
+    font-weight: 700;
+  }
+  #althiflSettingsModal #althiflDeleteModeBtn.active {
+    background: #fbe4e1 !important;
+    border-color: #d97366 !important;
+  }
+</style>
+
+<div id="althiflSettingsModal" role="dialog" aria-modal="true" aria-labelledby="althiflSettingsTitle" onclick="if(event.target===this)closeAppSettings()">
+  <div class="althifl-settings-card">
+    <div class="althifl-settings-head">
+      <h2 id="althiflSettingsTitle">⚙️ الإعدادات</h2>
+      <button type="button" class="althifl-settings-close" onclick="closeAppSettings()" aria-label="إغلاق">✕</button>
+    </div>
+
+    <div class="althifl-settings-group">
+      <div class="althifl-settings-group-title">اللغة والعرض</div>
+      <div class="althifl-settings-list">
+        <button id="langToggleBtn" class="guide-btn" type="button" onclick="toggleAppLanguage()">EN</button>
+      </div>
+    </div>
+
+    <div class="althifl-settings-group">
+      <div class="althifl-settings-group-title">المساعدة والتواصل</div>
+      <div class="althifl-settings-list">
+        <button id="guideOpenBtn" class="guide-btn" type="button" onclick="closeAppSettings(); openGuideModal(true)">التعليمات</button>
+        <button id="feedbackOpenBtn" class="feedback-btn" type="button" onclick="closeAppSettings(); openFeedbackPage()">الشكاوي والمقترحات</button>
+      </div>
+    </div>
+
+    <div class="althifl-settings-group">
+      <div class="althifl-settings-group-title">الرقابة والمشاهدة</div>
+      <div class="standalone-timer-actions" id="settingsControlsContainer">
+        <button id="timerBtn" class="standalone-timer-btn" type="button" onclick="guardedCycleWatchTimer()">مؤقت المشاهدة: إيقاف</button>
+        <button id="parentLockBtn" class="standalone-timer-btn" type="button" onclick="toggleParentLockMode()">قفل الوالدين: مفعل</button>
+        <button id="parentLockSetupBtn" class="standalone-timer-btn" type="button" onclick="openParentLockSetup()">ضبط قفل الوالدين</button>
+      </div>
+    </div>
+
+    <div class="althifl-settings-group">
+      <div class="althifl-settings-group-title">إدارة المقاطع</div>
+      <div class="althifl-settings-list" id="settingsDeleteSlot"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openAppSettings() {
+    const modal = document.getElementById('althiflSettingsModal');
+    if (!modal) return;
+    moveDeleteBtnIntoSettings();
+    modal.classList.add('open');
+  }
+
+  function closeAppSettings() {
+    const modal = document.getElementById('althiflSettingsModal');
+    if (modal) modal.classList.remove('open');
+  }
+
+  function moveDeleteBtnIntoSettings() {
+    const delBtn = document.getElementById('althiflDeleteModeBtn');
+    const slot = document.getElementById('settingsDeleteSlot');
+    if (delBtn && slot && delBtn.parentElement !== slot) {
+      slot.appendChild(delBtn);
+    }
+  }
+
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeAppSettings();
+  });
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function() {
+      setTimeout(moveDeleteBtnIntoSettings, 50);
+    });
+  } else {
+    setTimeout(moveDeleteBtnIntoSettings, 50);
+  }
 </script>
 
 </body>
